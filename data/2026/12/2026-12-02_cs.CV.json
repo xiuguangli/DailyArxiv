@@ -1,0 +1,42 @@
+[
+    {
+        "order": 1,
+        "date": "2026-12-02",
+        "date_url": "https://arxiv.org/catchup/cs.CV/2026-12-02?abs=True",
+        "arxiv_id": "2612.00006",
+        "abs_url": "https://arxiv.org/abs/2612.00006",
+        "pdf_url": "https://arxiv.org/pdf/2612.00006",
+        "title": "Lebesgue Integral-based Shape Vector Descriptors with Applications to GPS-Denied UAV Localization",
+        "authors": [
+            "Phan Thanh An",
+            "Pham Thanh Huu",
+            "Duong Xuan Vinh",
+            "Anh-Dung Tran"
+        ],
+        "comments": "",
+        "subjects": "Computer Vision and Pattern Recognition (cs.CV); Machine Learning (cs.LG); Robotics (cs.RO); Image and Video Processing (eess.IV); Functional Analysis (math.FA)",
+        "abstract": "Map-based localization of a UAV without GPS compares a descriptor computed from the onboard view with the descriptors of a reference map. Let $\\Omega,\\mathcal{O}\\subset\\mathbb{R}^d$ be bounded sets, the environment and the obstacles. At a point $x^*\\in\\Omega\\setminus\\mathcal{O}$ we define a shape vector $W(x^*)$ whose components are Lebesgue integrals of a weight function over the parts of a fixed partition of a neighborhood of $x^*$ that are visible from $x^*$. Under two hypotheses, continuous observability and local Lipschitz continuity of the visible set in the symmetric-difference measure, we prove that $x^*\\mapsto W(x^*)$ is lower semicontinuous, continuous and locally Lipschitz, and we give $L^p$ bounds. Both hypotheses hold at every point of $\\Omega\\setminus\\mathcal{O}$ when $\\Omega$ and $\\mathcal{O}$ are finite unions of polygons, which is the case for building maps. We also prove that refining the partition makes the cell-averaged descriptor converge in $L^p$ to the exact shape density, so two configurations that differ on a set of positive measure are eventually distinguished. With a uniform weight the descriptor reduces to an existing polygon-based descriptor, and a decaying weight separates configurations that the uniform weight cannot. On aerial imagery near Gia Dinh Park, Ho Chi Minh City, refining the partition reduces the average number of matching candidates from 3.42 to 2.83 while the true building stays among the candidates.",
+        "gemini2.5flash": "",
+        "overall_idea": ""
+    },
+    {
+        "order": 2,
+        "date": "2026-12-02",
+        "date_url": "https://arxiv.org/catchup/cs.CV/2026-12-02?abs=True",
+        "arxiv_id": "2612.00012",
+        "abs_url": "https://arxiv.org/abs/2612.00012",
+        "pdf_url": "https://arxiv.org/pdf/2612.00012",
+        "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+        "authors": [
+            "Minghao Chen",
+            "Youhao Huang",
+            "Ziquan Fang",
+            "Yunjun Gao"
+        ],
+        "comments": "",
+        "subjects": "Artificial Intelligence (cs.AI); Computer Vision and Pattern Recognition (cs.CV); Machine Learning (cs.LG)",
+        "abstract": "Road-level trajectory recovery reconstructs traversed road segments from sparse GPS observations, supporting location-based Web services. Cross-city recovery remains challenging when the target road network has no reusable road IDs and its attributes and spatial layout differ from those of the source city. Existing approaches face two limitations: road-level transfer models rely on city-specific road IDs and output layers that cannot be directly reused on a new network, whereas transferable coordinate-based models require a separate map-matching stage to obtain road-level trajectories, introducing additional matching errors. We propose Roamer, a road-set-adaptive framework for direct cross-city road-level trajectory recovery. Roamer employs an ID-free road-scoring mechanism that encodes roads from their attributes, geometry, and turn-annotated connectivity using a shared encoder, enabling road recovery over different road sets without rebuilding city-specific output layers. To distinguish roads with similar intrinsic features, it constructs a trip-conditioned road table that augments road representations with their relative spatial relations to visible observations. A directional gap-to-map retrieval module retrieves road evidence for each observation gap, preserving upstream and downstream connectivity to support inference of the missing road sequence. A pre-trained language model adapted via low-rank adaptation (LoRA) integrates retrieved map evidence with trajectory observations to jointly recover missing roads and moving ratios. Experiments show that Roamer i) improves cross-city trajectory recovery accuracy by 18.75%--44.64% and reduces MAE by 23.73%--51.83% over the strongest baselines, across six transfer directions and three sparsity levels; ii) achieves the best single-city trajectory recovery accuracy among 12 baselines; and iii) demonstrates model robustness and scalability.",
+        "gemini2.5flash": "",
+        "overall_idea": ""
+    }
+]

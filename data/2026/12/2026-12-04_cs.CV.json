@@ -1,0 +1,141 @@
+[
+    {
+        "order": 1,
+        "date": "2026-12-04",
+        "date_url": "https://arxiv.org/catchup/cs.CV/2026-12-04?abs=True",
+        "arxiv_id": "2612.04395",
+        "abs_url": "https://arxiv.org/abs/2612.04395",
+        "pdf_url": "https://arxiv.org/pdf/2612.04395",
+        "title": "A Five-Era Taxonomy and Benchmark Framework for Lane Detection: From Classical Heuristics to Vision Foundation Models in Autonomous Driving",
+        "authors": [
+            "Nitin Vishnoi"
+        ],
+        "comments": "",
+        "subjects": "Computer Vision and Pattern Recognition (cs.CV); Software Engineering (cs.SE)",
+        "abstract": "This survey paper traces the technological history of lane detection systems over the last quarter century, discussing paradigm shifts from classical computer vision methods to modern foundation models. The evolution is divided into five eras: Classical Vision-based (2000-2010), Feature + Geometry (2006-2014), CNN Segmentation (2015-2019), Anchor/Curve-based and Transformer Methods (2020-2022), and the Foundation Model generation (2023-present). Each phase is discussed based on methodological developments, pivotal contributions, performance attributes, and shortcomings. The survey synthesizes the original literature, showing how machine learning, deep learning, and scale-based pre-training have tackled robustness, generalization and real-time issues. We identify research gaps in edge cases, system integration, and suggest future directions towards cohesive perception models achieving optimal accuracy, efficiency, and interpretability.",
+        "gemini2.5flash": "",
+        "overall_idea": ""
+    },
+    {
+        "order": 2,
+        "date": "2026-12-04",
+        "date_url": "https://arxiv.org/catchup/cs.CV/2026-12-04?abs=True",
+        "arxiv_id": "2612.04399",
+        "abs_url": "https://arxiv.org/abs/2612.04399",
+        "pdf_url": "https://arxiv.org/pdf/2612.04399",
+        "title": "Can We Regress Periods from Differential Representations?",
+        "authors": [
+            "Tejas Lohia",
+            "Matthew Graham",
+            "Pavlos Protopapas",
+            "Ashish Mahabal"
+        ],
+        "comments": "29 pages, 11 figures, 23 tables. Corresponding authors: Lohia and Mahabal. this https URL",
+        "subjects": "Computer Vision and Pattern Recognition (cs.CV); Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+        "abstract": "Periodicity is a recurring structure in natural signals, motion, and video. Yet estimating a period is commonly formulated as a search over candidate values, with the resolution of the estimate determined by the candidate grid. We ask whether a period can instead be inferred directly from the structure of the observations. Our starting observation is that pairs of measurements separated by an integer multiple of the period tend to exhibit similar values. Collecting pairwise time differences and value differences into a two-dimensional dm-dt image makes this repetition visible as a sequence of bands. On a logarithmic time-gap axis, changing the period shifts the bands while preserving their arrangement, turning period estimation into a spatial pattern-recognition problem. We use a hybrid convolutional-transformer architecture to regress the period from this image. Since periods measured from real recordings inherit the errors of the methods used to obtain them, we train on synthetic signals with exact periods, constructed using the shapes, sampling patterns, and noise of real observations. The model outperforms existing methods on synthetic data. Across additional domains, the same representation and network count repeated actions in video, recover stellar periods, assess periodicity in tide-gauge records, and detect circadian rhythms in gene-expression data. Finally, attribution and deletion experiments on synthetic signals show that period prediction relies primarily on the spatial regions corresponding to the expected bands.",
+        "gemini2.5flash": "",
+        "overall_idea": ""
+    },
+    {
+        "order": 3,
+        "date": "2026-12-04",
+        "date_url": "https://arxiv.org/catchup/cs.CV/2026-12-04?abs=True",
+        "arxiv_id": "2612.04416",
+        "abs_url": "https://arxiv.org/abs/2612.04416",
+        "pdf_url": "https://arxiv.org/pdf/2612.04416",
+        "title": "Objev: A Unified Object-Centric Decision Model",
+        "authors": [
+            "Kaining Ying",
+            "Henghui Ding"
+        ],
+        "comments": "Project Page: this https URL",
+        "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+        "abstract": "We study whether a single candidate-selection model can make object-level decisions across image referring, reasoning segmentation, video track selection, and object association. We present Objev, which takes an image or video, a question, and candidate masks, boxes, or tracks from an external generator, and outputs a probability for every candidate in one forward pass to select one, several, or no instances. Each candidate enters a vision-language model as a hybrid instance, a token pooled from the model's own visual features followed by its box as text, and a Yes/No readout scores all candidates without generating an answer. One checkpoint per scale (0.8B, 4B, and 9B) is trained on all tasks. We also introduce Objev-Bench, groups of related image and video questions whose answers must stay fixed when options are reordered or added, and must change when the question, the referenced instance, or the target changes. Objev-4B achieves 64.6% exact-set accuracy on Objev-Bench test, against at most 18.2% for released decision models, and 77.8 gIoU on gRefCOCO val versus 68.9 for RAS-13B using the same candidates. Because a RAS-style selector trained with the same backbone and data matches Objev-4B there, this lead stems mostly from backbone and data. Under the same training recipe, hybrid instances outperform text boxes and object tokens by 3.0 and 1.8 points on Objev-Bench test, while generating the answer is more accurate but slower. Accuracy is bounded by candidate recall and by the question types seen in training.",
+        "gemini2.5flash": "",
+        "overall_idea": ""
+    },
+    {
+        "order": 4,
+        "date": "2026-12-04",
+        "date_url": "https://arxiv.org/catchup/cs.CV/2026-12-04?abs=True",
+        "arxiv_id": "2612.04400",
+        "abs_url": "https://arxiv.org/abs/2612.04400",
+        "pdf_url": "https://arxiv.org/pdf/2612.04400",
+        "title": "Intensity-Constrained Markov Random Field Maximum A Posteriori Estimation on Extended Bose-Hubbard Lattices",
+        "authors": [
+            "Tatum Middleton"
+        ],
+        "comments": "11 pages, 4 figures",
+        "subjects": "Quantum Physics (quant-ph); Quantum Gases (cond-mat.quant-gas); Computer Vision and Pattern Recognition (cs.CV)",
+        "abstract": "Current qubit-based encodings of maximum a posteriori (MAP) estimation problems on Markov random fields (MRFs) use multiple qubits to encode the multi-level pixel values of an image. We use a Fock-space encoding on the extended Bose-Hubbard Hamiltonian, in which each pixel is represented by a single bosonic site whose occupation is its label. Quadratic data and smoothness terms map exactly onto the extended Bose-Hubbard model, with site-dependent on-site repulsion, attractive pairwise interactions, and an external chemical potential representing a noisy data term. In practice, we use a zero-padding uniform on-site potential for hardware realism. Starting with a fixed particle number N, particle-number conservation enforces the total-intensity constraint throughout the evolution. Hopping dynamics are utilized for an adiabatic quantum algorithm, producing an atomic ground-state filling approximating the MAP labeling for fixed N. We present two-site time-dependent variational principle (TDVP) simulations on 7x7 lattices benchmarked against number-conserving classical algorithms. The simulations approximate the constrained optimum, with accuracy improving with longer ramps, but provide no evidence of quantum advantage. The mapping offers a hardware-native testbed for constrained analog quantum optimization.",
+        "gemini2.5flash": "",
+        "overall_idea": ""
+    },
+    {
+        "order": 5,
+        "date": "2026-12-04",
+        "date_url": "https://arxiv.org/catchup/cs.CV/2026-12-04?abs=True",
+        "arxiv_id": "2612.04415",
+        "abs_url": "https://arxiv.org/abs/2612.04415",
+        "pdf_url": "https://arxiv.org/pdf/2612.04415",
+        "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+        "authors": [
+            "Junwei Yu",
+            "Tsung-Han Wu",
+            "Zirui Wang",
+            "Fangzhou Zhao",
+            "Guanyou Li",
+            "Joseph E. Gonzalez",
+            "Adam Yala",
+            "David M. Chan",
+            "XuDong Wang",
+            "Trevor Darrell"
+        ],
+        "comments": "23 pages, 9 figures, 14 tables. Project page: this https URL",
+        "subjects": "Robotics (cs.RO); Computer Vision and Pattern Recognition (cs.CV); Machine Learning (cs.LG)",
+        "abstract": "Combining System 2 VLM planners with System 1 low-level policies is a powerful approach to agentic robotics. However, existing VLM planners often fail to track the outcomes of System 1 action execution, leading to commands that conflict with the current world state. To address this issue, we introduce InSync, the first reinforcement learning (RL) framework for agentic robotics to explicitly align System 2 planning with System 1 execution through turn-level feedback. InSync extends GRPO with a world-state verifier that provides rewards at two stages. Before execution, the verifier checks whether proposed commands account for expected state changes; after execution, it checks whether subsequent plans adapt to actual execution outcomes. The verifier is used only during training, so the planner requires no privileged world-state information at inference. Our framework supports a wide range of low-level policies, including symbolic skill executors, VLAs, and WAMs. Across EB-ALFRED and RoboLab-120, InSync consistently outperforms existing RL baselines with up to 4.5x better training efficiency than GRPO. Furthermore, InSync generalizes to unseen environments and tasks, achieving at least 1.3x higher task success and 3x fewer planning inconsistencies than prior agentic RL methods on EB-Habitat. It also transfers across low-level policies from $\\pi_{0.5}$ to Cosmos3-Nano-Policy without further training.",
+        "gemini2.5flash": "",
+        "overall_idea": ""
+    },
+    {
+        "order": 6,
+        "date": "2026-12-04",
+        "date_url": "https://arxiv.org/catchup/cs.CV/2026-12-04?abs=True",
+        "arxiv_id": "2612.04449",
+        "abs_url": "https://arxiv.org/abs/2612.04449",
+        "pdf_url": "https://arxiv.org/pdf/2612.04449",
+        "title": "D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussian Splatting for Streamable Free-Viewpoint Videos",
+        "authors": [
+            "Zhengxue Cheng",
+            "Tingxi Chen",
+            "Wenkang Zhang",
+            "Li Song",
+            "Wenjun Zhang"
+        ],
+        "comments": "",
+        "subjects": "Image and Video Processing (eess.IV); Computer Vision and Pattern Recognition (cs.CV); Multimedia (cs.MM)",
+        "abstract": "Dynamic 3D Gaussian Splatting (3DGS) has emerged as a powerful representation for high-fidelity free-viewpoint video (FVV). However, existing compression approaches tightly couple scene reconstruction with compression, demanding time-consuming, per-scene optimization that precludes zero-shot generalization and hinders scalable streaming. To overcome this limitation, we propose \\textbf{D-FCGS++}, a novel feedforward compression framework that enables optimization-free, inter-frame coding for {Gaussian sequences with consistent point counts and point indices.}. Our pipeline systematically organizes dynamic sequences into a Group-of-Frames (GoF) structure and designs dedicated compression tools for the first frame ($I_0$), key frames ($I_{key}$), and predictive frames ($P$). To strictly preserve temporal point indexing, we explicitly decouple geometry from appearance during compression. Specifically, spatial position motions are losslessly encoded without neural processing, while dense attribute motions for $P$-frames are predictively compressed using a highly efficient neural autoencoder. Additionally, to gracefully handle emerging complex motions, we introduce an independent residual branch that isolates and merges unaligned new Gaussians just prior to rendering, boosting visual details at negligible cost. Extensive experiments across diverse datasets demonstrate that D-FCGS++ achieves a state-of-the-art rate-distortion trade-off. Notably, it delivers a significant $17\\times$ reduction in overall storage on N3V dataset, without per-scene optimization compared to existing method 3DGStream, with isolated $P$-frame compression ratios exceeding $60\\times$, all while maintaining comparable high-fidelity rendering. This highly efficient, scene-agnostic paradigm paves the way for practical, real-time streaming of immersive 4D scenes.",
+        "gemini2.5flash": "",
+        "overall_idea": ""
+    },
+    {
+        "order": 7,
+        "date": "2026-12-04",
+        "date_url": "https://arxiv.org/catchup/cs.CV/2026-12-04?abs=True",
+        "arxiv_id": "2612.04460",
+        "abs_url": "https://arxiv.org/abs/2612.04460",
+        "pdf_url": "https://arxiv.org/pdf/2612.04460",
+        "title": "ConVeRT: Verifying Offline VLM Constraints for Weather-Aware Driving Policy Fine-Tuning",
+        "authors": [
+            "Hao Cheng",
+            "Zhouqiao Zhao",
+            "Zijin Wang",
+            "Xishun Liao"
+        ],
+        "comments": "",
+        "subjects": "Robotics (cs.RO); Computer Vision and Pattern Recognition (cs.CV)",
+        "abstract": "Vision-language models (VLMs) can reason about driving scenes but are too slow for a control loop, while reinforcement learning (RL) planners run in real time with safety thresholds set by hand. We let a frozen VLM propose scene-dependent driving constraints offline from nuScenes frames and fine-tune an RL planner under them, so that only the planner runs at test time. The VLM selects constraints from a fixed catalog and sets their thresholds, and a rule-based verifier rejects proposals that fall below safety floors, omit a required constraint, are looser in rain or at night than clear-weather limits, or fail a simplified one-second check. We fine-tune the pretrained CaRL planner with PPO-Lagrangian in CARLA, where rain lowers tire friction and darkness limits visibility, and compare the VLM constraints with a hand-written weather table. After reward-only fine-tuning, the planner runs red lights in 38% of episodes in Town05, which was held out during fine-tuning. The constrained groups share a red-light cost and run red lights less often. Constraints from either source reduce collisions relative to CaRL but cost progress, depending on the cap on the Lagrange multipliers; most rate multipliers reach this cap, and the rate budgets are not met. At the lower cap, planners fine-tuned under either source reach similar driving scores, but those under VLM constraints have fewer collisions (pooled over settings and seeds, 0.15 vs. 0.29 per km) and drive more slowly. This advantage does not appear when all six groups are retrained with weather inputs to the actor, so we do not attribute it to the VLM's judgement. Success varied less across seeds with the verifier only in the original higher-cap runs.",
+        "gemini2.5flash": "",
+        "overall_idea": ""
+    }
+]
